@@ -2,4 +2,4 @@
 
 ## Contents
 
-- [Timing]()
+- [Timing](https://github.com/hanifiyildirimdagi/nu-core/wiki/Timing)
